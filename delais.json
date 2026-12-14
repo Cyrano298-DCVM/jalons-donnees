@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-14T23:10:04.402Z",
+  "genere_le": "2026-12-14T23:11:47.663Z",
   "programmes": [
     {
       "code": "PERMIS-ETUDES-PROLONGATION",
@@ -93,21 +93,6 @@
       "releve_le": "2026-12-14"
     },
     {
-      "code": "CSQ-PSTQ",
-      "palier": "quebec",
-      "libelle_fr": "Programme de sélection des travailleurs qualifiés (examen de la demande)",
-      "libelle_en": "Skilled Worker Selection Program (application review)",
-      "disponible": true,
-      "delai_jours": 60,
-      "delai_min_jours": null,
-      "delai_max_jours": null,
-      "texte_officiel": "délai de 60 jours",
-      "unite_officielle": "jours",
-      "pourcentage_traite": 100,
-      "source_url": "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-selection-travailleurs-qualifies/examen",
-      "releve_le": "2026-12-14"
-    },
-    {
       "code": "EVALUATION-COMPARATIVE",
       "palier": "quebec",
       "libelle_fr": "Demande d'évaluation comparative des études effectuées hors du Québec",
@@ -116,7 +101,7 @@
       "delai_jours": 84,
       "delai_min_jours": null,
       "delai_max_jours": null,
-      "texte_officiel": "Nous rendons un avis à la suite d’une demande d’évaluation comparative des études effectuées hors du Québec dans un délai maximal de 60 jours ouvrables pour les demandes accompagnées.",
+      "texte_officiel": "Nous rendons un avis à la suite d’une demande d’évaluation comparative des études effectuées hors du Québec dans un délai maximal de 60 jours ouvrables pour les demandes accompagnées, au moment de leur soumission, d’une lettre appuyant une priorité de traitement — lettre d’un employeur, d’une autorité de réglementation ou lettre de Services Québec mentionnant qu’une évaluation comparative est requise (pour 80% des demandes);",
       "unite_officielle": "jours_ouvrables",
       "pourcentage_traite": 80,
       "source_url": "https://www.quebec.ca/immigration/travailler-quebec/faire-reconnaitre-competences-acquises-etranger/obtenir-evaluation-comparative/soumettre-demande",
@@ -133,7 +118,7 @@
       "delai_max_jours": null,
       "texte_officiel": "La plupart des demandes d’engagement sont traitées dans un délai de 3 mois.",
       "unite_officielle": "mois",
-      "pourcentage_traite": 100,
+      "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/parrainer-membre-famille/parrainer-partenaire-conjugal/presenter-demande-engagement-conjoint",
       "releve_le": "2026-12-14"
     },
@@ -148,7 +133,7 @@
       "delai_max_jours": null,
       "texte_officiel": "La plupart des demandes d’engagement sont traitées dans un délai de 3 mois.",
       "unite_officielle": "mois",
-      "pourcentage_traite": 100,
+      "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/parrainer-membre-famille/parrainer-pere-mere-grand-parent/demande-engagement",
       "releve_le": "2026-12-14"
     },
@@ -163,7 +148,7 @@
       "delai_max_jours": null,
       "texte_officiel": "La plupart des demandes d’engagement sont traitées dans un délai de 3 mois.",
       "unite_officielle": "mois",
-      "pourcentage_traite": 100,
+      "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/parrainer-membre-famille/parrainer-enfant-a-charge/demande-engagement",
       "releve_le": "2026-12-14"
     },
@@ -178,7 +163,7 @@
       "delai_max_jours": null,
       "texte_officiel": "La plupart des demandes d’engagement sont traitées dans un délai de 3 mois.",
       "unite_officielle": "mois",
-      "pourcentage_traite": 100,
+      "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/parrainer-membre-famille/parrainer-enfant-a-adopter/demande-engagement",
       "releve_le": "2026-12-14"
     },
@@ -192,8 +177,8 @@
       "delai_min_jours": null,
       "delai_max_jours": null,
       "texte_officiel": "La plupart des demandes d’engagement sont traitées dans un délai de 3 mois.",
-      "unite_officielle": "jours",
-      "pourcentage_traite": 100,
+      "unite_officielle": "mois",
+      "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/parrainer-membre-famille/parrainer-frere-soeur-neveu-niece-petit-enfant/demande-engagement",
       "releve_le": "2026-12-14"
     }
