@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "genere_le": "2026-12-14T23:11:47.663Z",
+  "genere_le": "2026-12-17T12:00:18.529Z",
   "programmes": [
     {
       "code": "PERMIS-ETUDES-PROLONGATION",
@@ -60,7 +60,7 @@
       "unite_officielle": "jours_ouvrables",
       "pourcentage_traite": 80,
       "source_url": "https://www.quebec.ca/education/etudier-quebec/demande-selection-temporaire",
-      "releve_le": "2026-12-14"
+      "releve_le": "2026-12-17"
     },
     {
       "code": "CSQ-PRTQ",
@@ -75,7 +75,7 @@
       "unite_officielle": null,
       "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-regulier-travailleurs-qualifies/presenter-demande",
-      "releve_le": "2026-12-14"
+      "releve_le": "2026-12-17"
     },
     {
       "code": "CSQ-PEQ",
@@ -90,7 +90,7 @@
       "unite_officielle": null,
       "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/travailleurs-qualifies/programme-experience-quebecoise/presenter-demande",
-      "releve_le": "2026-12-14"
+      "releve_le": "2026-12-17"
     },
     {
       "code": "EVALUATION-COMPARATIVE",
@@ -101,11 +101,11 @@
       "delai_jours": 84,
       "delai_min_jours": null,
       "delai_max_jours": null,
-      "texte_officiel": "Nous rendons un avis à la suite d’une demande d’évaluation comparative des études effectuées hors du Québec dans un délai maximal de 60 jours ouvrables pour les demandes accompagnées, au moment de leur soumission, d’une lettre appuyant une priorité de traitement — lettre d’un employeur, d’une autorité de réglementation ou lettre de Services Québec mentionnant qu’une évaluation comparative est requise (pour 80% des demandes);",
+      "texte_officiel": "Nous rendons un avis à la suite d’une demande d’évaluation comparative des études effectuées hors du Québec dans un délai maximal de 60 jours ouvrables pour les demandes accompagnées, au moment de leur soumission, d’une lettre appuyant une priorité de traitement — lettre d’un employeur, d’une autorité de réglementation ou lettre de Services Québec mentionnant qu’une évaluation comparative est requise (pour 80% des demandes).",
       "unite_officielle": "jours_ouvrables",
       "pourcentage_traite": 80,
       "source_url": "https://www.quebec.ca/immigration/travailler-quebec/faire-reconnaitre-competences-acquises-etranger/obtenir-evaluation-comparative/soumettre-demande",
-      "releve_le": "2026-12-14"
+      "releve_le": "2026-12-17"
     },
     {
       "code": "PARRAINAGE-QC-CONJOINT",
@@ -120,7 +120,7 @@
       "unite_officielle": "mois",
       "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/parrainer-membre-famille/parrainer-partenaire-conjugal/presenter-demande-engagement-conjoint",
-      "releve_le": "2026-12-14"
+      "releve_le": "2026-12-17"
     },
     {
       "code": "PARRAINAGE-QC-PARENTS",
@@ -135,7 +135,7 @@
       "unite_officielle": "mois",
       "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/parrainer-membre-famille/parrainer-pere-mere-grand-parent/demande-engagement",
-      "releve_le": "2026-12-14"
+      "releve_le": "2026-12-17"
     },
     {
       "code": "PARRAINAGE-QC-ENFANT",
@@ -150,7 +150,7 @@
       "unite_officielle": "mois",
       "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/parrainer-membre-famille/parrainer-enfant-a-charge/demande-engagement",
-      "releve_le": "2026-12-14"
+      "releve_le": "2026-12-17"
     },
     {
       "code": "PARRAINAGE-QC-ADOPTION",
@@ -165,7 +165,7 @@
       "unite_officielle": "mois",
       "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/parrainer-membre-famille/parrainer-enfant-a-adopter/demande-engagement",
-      "releve_le": "2026-12-14"
+      "releve_le": "2026-12-17"
     },
     {
       "code": "PARRAINAGE-QC-ORPHELIN",
@@ -180,7 +180,7 @@
       "unite_officielle": "mois",
       "pourcentage_traite": null,
       "source_url": "https://www.quebec.ca/immigration/permanente/parrainer-membre-famille/parrainer-frere-soeur-neveu-niece-petit-enfant/demande-engagement",
-      "releve_le": "2026-12-14"
+      "releve_le": "2026-12-17"
     }
   ]
 }
